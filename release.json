@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.9",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.9",
+  "release_tag": "v0.3.10",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.10",
   "components": {
     "android": {
-      "version": "0.3.9",
-      "file": "Centauri3D-0.3.9.apk",
-      "size": 23250132,
-      "sha256": "67eb08b15c35a871b327f5aacc9c4383566898942675aff013b38fd7df4c1648",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.9/Centauri3D-0.3.9.apk"
+      "version": "0.3.10",
+      "file": "Centauri3D-0.3.10.apk",
+      "size": 23352532,
+      "sha256": "7d710395c8a582c29d955ec01242d0a5569886cbf23c909c35635a025f9aab46",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.10/Centauri3D-0.3.10.apk"
     },
     "server_amd64": {
-      "version": "0.3.9-1",
-      "file": "centauri3d_0.3.9-1_amd64.deb",
-      "size": 3552676,
-      "sha256": "fb1c2f945d011b95a940fe9c2cbe982b627812ffd20b5d9aa5abac07cbc37cf0",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.9/centauri3d_0.3.9-1_amd64.deb"
+      "version": "0.3.10-1",
+      "file": "centauri3d_0.3.10-1_amd64.deb",
+      "size": 3565068,
+      "sha256": "3528ad99b27d8228e8c531f66cd5de395363ba39bfa290a4ef826d0b357eb576",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.10/centauri3d_0.3.10-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.9-1",
-      "file": "centauri3d_0.3.9-1_arm64.deb",
-      "size": 3060928,
-      "sha256": "4dbc6fa0b0375f0fbe3ce1694e64e5541ec717039e6a09570970e4567e767dd0",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.9/centauri3d_0.3.9-1_arm64.deb"
+      "version": "0.3.10-1",
+      "file": "centauri3d_0.3.10-1_arm64.deb",
+      "size": 3072620,
+      "sha256": "368e7ba9027d619737221f41e00d60bf6fb487882db307c32cb1f6803f20c556",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.10/centauri3d_0.3.10-1_arm64.deb"
     }
   }
 }
