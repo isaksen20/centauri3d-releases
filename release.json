@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.38",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.38",
+  "release_tag": "v0.3.40",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.40",
   "components": {
     "android": {
-      "version": "0.3.38",
-      "file": "Centauri3D-0.3.38.apk",
-      "size": 23893204,
-      "sha256": "59cfe2b17ca94c08919389e981e9183a25b8fd6028a7a61254b916bc7fdc88bc",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/Centauri3D-0.3.38.apk"
+      "version": "0.3.40",
+      "file": "Centauri3D-0.3.40.apk",
+      "size": 23909588,
+      "sha256": "be08d9c6685aa077eb1c2d2c13237426935b6a24087c32f47bcb6c9657563725",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.40/Centauri3D-0.3.40.apk"
     },
     "server_amd64": {
-      "version": "0.3.38-1",
-      "file": "centauri3d_0.3.38-1_amd64.deb",
-      "size": 3856692,
-      "sha256": "50c7bb82b2f007fbb93772e4736d60ae566ff8f4fc3767ccca056e7bbfa33ca2",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/centauri3d_0.3.38-1_amd64.deb"
+      "version": "0.3.40-1",
+      "file": "centauri3d_0.3.40-1_amd64.deb",
+      "size": 3857636,
+      "sha256": "f9111a4953db9c0ca21bd2d6295cee1f210b248106369582100dd15af558b61e",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.40/centauri3d_0.3.40-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.38-1",
-      "file": "centauri3d_0.3.38-1_arm64.deb",
-      "size": 3331844,
-      "sha256": "e24fdbc5e4d82d36d7a1d87ac184dce1d882709f944d4f8a58752e2f4aaca7db",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/centauri3d_0.3.38-1_arm64.deb"
+      "version": "0.3.40-1",
+      "file": "centauri3d_0.3.40-1_arm64.deb",
+      "size": 3331736,
+      "sha256": "8416b9f6251e745d6373630d63db84b223a12b1b0f0321f31051db06be5800d7",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.40/centauri3d_0.3.40-1_arm64.deb"
     }
   },
-  "notes": "## Skriverprofiler\n\n- Legg inn byggevolum, plateform, nullpunkt, kinematikk, ekstrudere og dyse per skriver. Forh\u00e5ndsvisningen viser platens form, proporsjoner og nullpunkt.\n- P\u00e5 nett finner du **Skriverprofil** under **Skrivere**. I Android finner du den i menyen ved skriveren.\n- Profilen lagres n\u00e5r skriveren bekrefter at den er ledig. Skriveren bruker fortsatt sine egne grenser for bevegelse og temperatur.\n\nUtgivelsen inneholder signert Android-APK og serverpakker for Debian amd64 og arm64."
+  "notes": "## CC1 og OrcaSlicer\n\nCentauri3D frigir WebSocket-forbindelsen til CC1 etter hver operasjon, slik at skriverens nettgrensesnitt og OrcaSlicer f\u00e5r bedre tilgang. Rettelsen gjelder b\u00e5de serveren og Androids direkte lokaltilkobling. Status og filliste er testet p\u00e5 en fysisk CC1 med en annen klient tilkoblet. En direkte opplasting fra OrcaSlicer gjenst\u00e5r \u00e5 teste.\n\n## Fullskjermkamera i Android\n\nKnip med to fingre eller bruk pluss og minus for \u00e5 zoome opptil 5\u00d7. Dra med \u00e9n finger for \u00e5 panorere. Fullskjerm \u00e5pner med hele bildet."
 }
