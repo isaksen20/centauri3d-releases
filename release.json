@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.32",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.32",
+  "release_tag": "v0.3.33",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.33",
   "components": {
     "android": {
-      "version": "0.3.32",
-      "file": "Centauri3D-0.3.32.apk",
-      "size": 23774420,
-      "sha256": "14beb0a4cc40fd11fd6356e68bc57c578384ce3c11b963890fc64b16c1fa9c3b",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/Centauri3D-0.3.32.apk"
+      "version": "0.3.33",
+      "file": "Centauri3D-0.3.33.apk",
+      "size": 23803092,
+      "sha256": "d3dc3c2b8c628de40cd401490d43b9842c409539a523fdb10b5407dd054180c2",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.33/Centauri3D-0.3.33.apk"
     },
     "server_amd64": {
-      "version": "0.3.32-1",
-      "file": "centauri3d_0.3.32-1_amd64.deb",
-      "size": 3819852,
-      "sha256": "d8d43a4e8d20bbf0b17aeb037a34838a1e1a3abbcd4e932feda8115fdc6b9e9e",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/centauri3d_0.3.32-1_amd64.deb"
+      "version": "0.3.33-1",
+      "file": "centauri3d_0.3.33-1_amd64.deb",
+      "size": 3838972,
+      "sha256": "e62b050ab85e5c2c9836a3b9dfc7d1adbb55cf6e9e3007c61e84852d98112dbc",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.33/centauri3d_0.3.33-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.32-1",
-      "file": "centauri3d_0.3.32-1_arm64.deb",
-      "size": 3296544,
-      "sha256": "40e74015e7e3ccd9ea1eb8690f624042a7b4282149c3b91610675783660411db",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/centauri3d_0.3.32-1_arm64.deb"
+      "version": "0.3.33-1",
+      "file": "centauri3d_0.3.33-1_arm64.deb",
+      "size": 3317540,
+      "sha256": "2cc62a35a0e55ed4999e02d9e336d49a0a5aef6877322af9ca071886bdd652de",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.33/centauri3d_0.3.33-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.32\n\n- Bruk samme innlogging eller appparing til \u00e5 klargj\u00f8re, installere og aktivere oppdateringer for server, noder og tillegg. Ordin\u00e6re innstillinger, inkludert kamera, kan lagres fra den aktive \u00f8kten.\n- Endring av nodetilganger bekreftes med nodens administratorpassord. Separat omstart eller avslutning av hele Linux-verten beholder passordbekreftelsen. Passordbytte og Linux-terminal bruker sine egne innloggingssteg.\n- Skriverveiviseren kan \u00e5pnes fra **Skrivere** etter f\u00f8rstegangsoppsettet. Den har en tilkoblingstest i nettgrensesnittet og Android som viser driver og status f\u00f8r du lagrer. Marlin-noder bruker godkjenningen p\u00e5 noden.\n\nOppdater hovedserveren f\u00f8r Android-appen hvis begge er eldre enn 0.3.32. Utgivelsen inneholder en signert APK og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.33\n\n- **Plugins** vises mellom **Timelapse** og **Innstillinger** for parede OctoPrint USB-noder. Se installerte plugins, aktiver, deaktiver og avinstaller st\u00f8ttede plugins fra hovedserveren eller Android. Centauri3D-katalogen starter med Job History. Utvidelser som krever egne Python-pakker eller OctoPrint-webvisninger trenger egen integrasjon.\n- OctoPrint-panelet viser USB-port og baudrate og lar deg endre automatisk tilkobling og starte OctoPrint-tjenesten p\u00e5 nytt. Bruk **Koble fra** under **Tilkobling** n\u00e5r USB-skriveren er ledig.\n- Str\u00f8mknapp i Android for USB-skrivere som har to konfigurerte lokale webhooks i Home Assistant. Oppsettet finnes under **Skrivere** p\u00e5 hovedserveren. Av krever at noden bekrefter ledig skriverstatus.\n- To nye **Raspberry Pi-testbilder** for Pi 3 og 4. **OS** er for nettleser og app. **Control** inkluderer touchgrensesnittet. Begge inkluderer Centauri3D 0.3.33, OctoPrint USB og n\u00f8dvendige pakker for f\u00f8rstegangsoppsett uten egen Centauri3D-oppgradering. Pakkekontroll, partisjoner, FAT, ext4 og Wi-Fi-malen er verifisert. Fysisk oppstart av disse bildefilene gjenst\u00e5r.\n\nFor en eksisterende installasjon kan du oppdatere Centauri3D med Debian-pakken. Bruk den nye APK-en og oppdater b\u00e5de hovedserver og USB-node for de nye funksjonene."
 }
