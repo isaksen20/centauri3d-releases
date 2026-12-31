@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.36",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.36",
+  "release_tag": "v0.3.37",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.37",
   "components": {
     "android": {
-      "version": "0.3.36",
-      "file": "Centauri3D-0.3.36.apk",
+      "version": "0.3.37",
+      "file": "Centauri3D-0.3.37.apk",
       "size": 23864532,
-      "sha256": "54ba63e710dfb91891f4a7b3cbe477352243c46ee56b274fa321e2fc8fe89a5c",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/Centauri3D-0.3.36.apk"
+      "sha256": "3589b476d27fc766b641b35d8ccf2b0d6806ba1abfedfd4701122b305ebbe3cc",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/Centauri3D-0.3.37.apk"
     },
     "server_amd64": {
-      "version": "0.3.36-1",
-      "file": "centauri3d_0.3.36-1_amd64.deb",
-      "size": 3848944,
-      "sha256": "06ba63887cfe5e90494942487edfd78c27d83c0e9f08f290dedaa362c81bcc8c",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/centauri3d_0.3.36-1_amd64.deb"
+      "version": "0.3.37-1",
+      "file": "centauri3d_0.3.37-1_amd64.deb",
+      "size": 3848624,
+      "sha256": "8fd9dae89658d5928cd58bfec3e2df461337a730f16eb3a21e0140053df22c5d",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/centauri3d_0.3.37-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.36-1",
-      "file": "centauri3d_0.3.36-1_arm64.deb",
-      "size": 3325752,
-      "sha256": "501f10769f7e8fe30ad99df3562e37b74f9f1d8e698730ba0fe9800f6ce0603b",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/centauri3d_0.3.36-1_arm64.deb"
+      "version": "0.3.37-1",
+      "file": "centauri3d_0.3.37-1_arm64.deb",
+      "size": 3324820,
+      "sha256": "c9ba1cd5f90e3dae77b201cd2618de29938f1b3defcb06f896bed9535aa8a898",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/centauri3d_0.3.37-1_arm64.deb"
     }
   },
-  "notes": "## Nytt i 0.3.36\n\n- Styringsringen i Android og nettgrensesnittet samler aksebevegelse, hjemkj\u00f8ring, kamerabilde og zoom. Velg mellom 0,5, 1, 10 og 100 mm.\n- Android har valg mellom \u00e9n og to kolonner under **Innstillinger \u2192 Flisoppsett**. To kolonner er standard. Kameraoversikten viser hele kamerabildet i kildens proporsjoner.\n- USB-noden viser en feilmelding hvis den valgte eller sist brukte USB-porten mangler. En ny port kan velges i OctoPrint.\n\nUtgivelsen inneholder en signert Android-APK og serverpakker for Debian amd64 og arm64. Styringen er testet mot en simulert skriver i Firefox og Android-emulator."
+  "notes": "## Kamera i styringen\n\nDet sirkul\u00e6re kamerafeltet i Android og Centauri3D Control \u00e5pner med samme utsnitt som f\u00f8r. Trykk minus \u00e9n gang for et bredere utsnitt, eller to ganger for \u00e5 se hele kamerabildet. Pluss g\u00e5r tilbake til standardutsnittet og kan zoome videre inn."
 }
