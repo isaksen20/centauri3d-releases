@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.37",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.37",
+  "release_tag": "v0.3.38",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.38",
   "components": {
     "android": {
-      "version": "0.3.37",
-      "file": "Centauri3D-0.3.37.apk",
-      "size": 23864532,
-      "sha256": "3589b476d27fc766b641b35d8ccf2b0d6806ba1abfedfd4701122b305ebbe3cc",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/Centauri3D-0.3.37.apk"
+      "version": "0.3.38",
+      "file": "Centauri3D-0.3.38.apk",
+      "size": 23893204,
+      "sha256": "59cfe2b17ca94c08919389e981e9183a25b8fd6028a7a61254b916bc7fdc88bc",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/Centauri3D-0.3.38.apk"
     },
     "server_amd64": {
-      "version": "0.3.37-1",
-      "file": "centauri3d_0.3.37-1_amd64.deb",
-      "size": 3848624,
-      "sha256": "8fd9dae89658d5928cd58bfec3e2df461337a730f16eb3a21e0140053df22c5d",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/centauri3d_0.3.37-1_amd64.deb"
+      "version": "0.3.38-1",
+      "file": "centauri3d_0.3.38-1_amd64.deb",
+      "size": 3856692,
+      "sha256": "50c7bb82b2f007fbb93772e4736d60ae566ff8f4fc3767ccca056e7bbfa33ca2",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/centauri3d_0.3.38-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.37-1",
-      "file": "centauri3d_0.3.37-1_arm64.deb",
-      "size": 3324820,
-      "sha256": "c9ba1cd5f90e3dae77b201cd2618de29938f1b3defcb06f896bed9535aa8a898",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.37/centauri3d_0.3.37-1_arm64.deb"
+      "version": "0.3.38-1",
+      "file": "centauri3d_0.3.38-1_arm64.deb",
+      "size": 3331844,
+      "sha256": "e24fdbc5e4d82d36d7a1d87ac184dce1d882709f944d4f8a58752e2f4aaca7db",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.38/centauri3d_0.3.38-1_arm64.deb"
     }
   },
-  "notes": "## Kamera i styringen\n\nDet sirkul\u00e6re kamerafeltet i Android og Centauri3D Control \u00e5pner med samme utsnitt som f\u00f8r. Trykk minus \u00e9n gang for et bredere utsnitt, eller to ganger for \u00e5 se hele kamerabildet. Pluss g\u00e5r tilbake til standardutsnittet og kan zoome videre inn."
+  "notes": "## Skriverprofiler\n\n- Legg inn byggevolum, plateform, nullpunkt, kinematikk, ekstrudere og dyse per skriver. Forh\u00e5ndsvisningen viser platens form, proporsjoner og nullpunkt.\n- P\u00e5 nett finner du **Skriverprofil** under **Skrivere**. I Android finner du den i menyen ved skriveren.\n- Profilen lagres n\u00e5r skriveren bekrefter at den er ledig. Skriveren bruker fortsatt sine egne grenser for bevegelse og temperatur.\n\nUtgivelsen inneholder signert Android-APK og serverpakker for Debian amd64 og arm64."
 }
