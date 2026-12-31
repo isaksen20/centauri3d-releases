@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.43",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.43",
+  "release_tag": "v0.3.44",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.44",
   "components": {
     "android": {
-      "version": "0.3.43",
-      "file": "Centauri3D-0.3.43.apk",
+      "version": "0.3.44",
+      "file": "Centauri3D-0.3.44.apk",
       "size": 23946452,
-      "sha256": "50c2adb176b48ecb3b77c51147959ee7dc5e74f8d536fe9fa6d817cbb75ceec7",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.43/Centauri3D-0.3.43.apk"
+      "sha256": "5bf7274aa1c37195efdb9fbfd1f0b42210be8df26efac0fdab87125291b7a922",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.44/Centauri3D-0.3.44.apk"
     },
     "server_amd64": {
-      "version": "0.3.43-1",
-      "file": "centauri3d_0.3.43-1_amd64.deb",
-      "size": 3874192,
-      "sha256": "ed4d16956cb6f2d621ed2042df69631edce2712a6bf8bf8563461b73c4c27b3d",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.43/centauri3d_0.3.43-1_amd64.deb"
+      "version": "0.3.44-1",
+      "file": "centauri3d_0.3.44-1_amd64.deb",
+      "size": 3881212,
+      "sha256": "6cc502eac7030af0cba95746aa4c120d9c86356540c9e94143396cefba6e3ce7",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.44/centauri3d_0.3.44-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.43-1",
-      "file": "centauri3d_0.3.43-1_arm64.deb",
-      "size": 3347540,
-      "sha256": "4ca9beac590c3f5a9ae3ff3288f5b1f261f661f6cdf5c4f211f0376645835022",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.43/centauri3d_0.3.43-1_arm64.deb"
+      "version": "0.3.44-1",
+      "file": "centauri3d_0.3.44-1_arm64.deb",
+      "size": 3353412,
+      "sha256": "15aa067668fa0bc362bb5e821b398439d249bfae75007ca62139b8753296571f",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.44/centauri3d_0.3.44-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.43\n\n- \u00c5pne **Skriverprofil** for \u00e5 angi X- og Y-forskyvning av nullpunktet p\u00e5 byggeplaten. Android og Centauri3D Control viser plasseringen med \u00e9n gang. Bruk **Nullstill forskyvning** for \u00e5 g\u00e5 tilbake til hj\u00f8rnet eller sentrum.\n- \u00c5pne **Skrivere \u2192 OctoPrint API** i Centauri3D Control for \u00e5 opprette en egen opplastingsn\u00f8kkel for en OctoPrint-node. Siden viser adressen og lar deg laste ned sertifikatet til sliceren p\u00e5 PC-en. Noden bruker en separat lokal HTTPS-port (8557). Eksisterende noder m\u00e5 oppdateres for \u00e5 bruke funksjonen.\n- Utgivelsen inneholder den signerte Android-appen og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.44\n\n- Velg TCP-porten Android-appen bruker, og gi hver server en egen lokal HTTPS-adresse under **Innstillinger \u2192 Server \u2192 Nettverk**. Standard app-port er 8553. Kontrollpanelet bruker port 8554. Endringene tas i bruk ved omstart.\n- F\u00f8rstegangsoppsett p\u00e5 minnekort leser `API_PORT` og `HTTPS_ADDRESS` fra `usrwificonfig.txt`. Debian-pakken inneholder den oppdaterte malen i `/usr/share/doc/centauri3d/usrwificonfig.txt`.\n- Utgivelsen inkluderer ogs\u00e5 X- og Y-forskyvning av nullpunktet i skriverprofiler og **OctoPrint API** per node for opplasting fra en slicer p\u00e5 PC-en."
 }
