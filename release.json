@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.30",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.30",
+  "release_tag": "v0.3.31",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.31",
   "components": {
     "android": {
-      "version": "0.3.30",
-      "file": "Centauri3D-0.3.30.apk",
-      "size": 23753940,
-      "sha256": "4b5c5b48f09dce3b99a11b6fc5f61be08599e8becf6bcf49b7e2a65c78664534",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/Centauri3D-0.3.30.apk"
+      "version": "0.3.31",
+      "file": "Centauri3D-0.3.31.apk",
+      "size": 23774420,
+      "sha256": "11ab30437e627252fd33bc98477af9262ab483cb21fe2276109334bdcc98afcb",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/Centauri3D-0.3.31.apk"
     },
     "server_amd64": {
-      "version": "0.3.30-1",
-      "file": "centauri3d_0.3.30-1_amd64.deb",
-      "size": 3790352,
-      "sha256": "1072f619e3b842500ac48e51026a0032ce2328233ac95f079ab457810019ca10",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/centauri3d_0.3.30-1_amd64.deb"
+      "version": "0.3.31-1",
+      "file": "centauri3d_0.3.31-1_amd64.deb",
+      "size": 3817252,
+      "sha256": "f5704ca7e8a12b5e169ba0e05c120fd3575df376e703fc2195a3c8e2230edd81",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/centauri3d_0.3.31-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.30-1",
-      "file": "centauri3d_0.3.30-1_arm64.deb",
-      "size": 3274404,
-      "sha256": "1957d7e73a1d1b29a66a7273a34b5e1705077f46fa795530df5f41feeaa5d192",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/centauri3d_0.3.30-1_arm64.deb"
+      "version": "0.3.31-1",
+      "file": "centauri3d_0.3.31-1_arm64.deb",
+      "size": 3296076,
+      "sha256": "3f74764fea185775feeaf0b5ca0157ef24c05513023cc18619f074ab9518e71e",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/centauri3d_0.3.31-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.30\n\n- Frakoblede Marlin USB-skrivere har **Koble til** under **Tilkobling** i Centauri3D Control og i Android. Noden pr\u00f8ver sist fungerende baudrate f\u00f8r automatisk s\u00f8k.\n- N\u00e5r en foreldet OctoPrint-n\u00f8kkel blir avvist, kontrollerer noden om den lokale skriveren allerede har en fungerende n\u00f8kkel. Hovedserveren beholder paringen og noden beholder OctoPrint-n\u00f8kkelen lokalt.\n- Visningsnavn kan endres p\u00e5 skrivere og noder. Android har valget i menyen p\u00e5 skriverkortet. Nettgrensesnittet har det under **Skrivere** og p\u00e5 hvert nodekort under **Oppdateringer**.\n- Tannhjulet ved kameraet \u00e5pner innstillingene i appen eller hovedserverens nettgrensesnitt. For et paret CSI-kamera lagrer hovedserveren innstillingene p\u00e5 noden. Begge serverne m\u00e5 kj\u00f8re 0.3.30 eller nyere.\n- Endre vedlikeholds-, installasjons- og avslutningstilgang fra hovedserveren eller Android. Endring krever administratorbekreftelse fra begge serverne.\n- **SSH-terminal** p\u00e5 nodekortet \u00e5pner valgt node i en SSH-klient. Noden m\u00e5 ha SSH aktivert og kunne n\u00e5s fra enheten.\n\nSignert Android-APK og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.31\n\n- Bjellen i Centauri3D Control og **Oppdateringer** i nettgrensesnittet og Android viser tilgjengelige oppdateringer for installerte tillegg p\u00e5 hovedserveren og godkjente skrivernoder.\n- Velg **Oppdater** og bekreft med administratorpassordet. Oppdateringen kj\u00f8res p\u00e5 maskinen som har tillegget, og venter p\u00e5 ledige skrivere og ferdig slicing. Varselet forsvinner etter at den nye versjonen er registrert.\n- Bubblewrap og \u00b5Streamer bruker Debians pakkekilder. OctoPrint bruker Debian-pakken for Centauri3D USB n\u00e5r en nyere pakke er tilgjengelig fra APT eller den signerte Centauri3D-kanalen. OrcaSlicer kan oppdateres fra en Debian-pakke eller til den godkjente AppImage-utgaven for amd64 og arm64.\n- For sentrale tillegg p\u00e5 en node m\u00e5 begge serverne kj\u00f8re 0.3.31 eller nyere. Hovedserveren trenger installasjonstilgang p\u00e5 noden.\n- Oppdateringssjekken for Centauri3D henter den signerte versjonslisten i samme overf\u00f8ringsformat p\u00e5 alle plattformer.\n\nSignert Android-APK og Debian-pakker for amd64 og arm64."
 }
