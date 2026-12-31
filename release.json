@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.29",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.29",
+  "release_tag": "v0.3.30",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.30",
   "components": {
     "android": {
-      "version": "0.3.29",
-      "file": "Centauri3D-0.3.29.apk",
-      "size": 23692500,
-      "sha256": "8173344fdeb068f2e79aec1ed4da5b6ae5bc1e7fb81463dac88e5451b18fc1e0",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/Centauri3D-0.3.29.apk"
+      "version": "0.3.30",
+      "file": "Centauri3D-0.3.30.apk",
+      "size": 23753940,
+      "sha256": "4b5c5b48f09dce3b99a11b6fc5f61be08599e8becf6bcf49b7e2a65c78664534",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/Centauri3D-0.3.30.apk"
     },
     "server_amd64": {
-      "version": "0.3.29-1",
-      "file": "centauri3d_0.3.29-1_amd64.deb",
-      "size": 3770292,
-      "sha256": "f00e9b0152208f96f59dce6bfd76e2f61ae0fcb31656956327cc51f7cc0a698e",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/centauri3d_0.3.29-1_amd64.deb"
+      "version": "0.3.30-1",
+      "file": "centauri3d_0.3.30-1_amd64.deb",
+      "size": 3790352,
+      "sha256": "1072f619e3b842500ac48e51026a0032ce2328233ac95f079ab457810019ca10",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/centauri3d_0.3.30-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.29-1",
-      "file": "centauri3d_0.3.29-1_arm64.deb",
-      "size": 3257140,
-      "sha256": "55f9496f45a19451c6f88ea654af729d1ff1e2dc4d77c079894080b7aca9d9c9",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/centauri3d_0.3.29-1_arm64.deb"
+      "version": "0.3.30-1",
+      "file": "centauri3d_0.3.30-1_arm64.deb",
+      "size": 3274404,
+      "sha256": "1957d7e73a1d1b29a66a7273a34b5e1705077f46fa795530df5f41feeaa5d192",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.30/centauri3d_0.3.30-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.29\n\n- \u00c5pne den innebygde Linux-terminalen under Innstillinger \u2192 Terminal i Centauri3D Control. Debian-verter kan aktivere den med den medf\u00f8lgende kommandoen p\u00e5 Linux-verten.\n- Tannhjul ved Fullskjerm \u00e5pner kamerainnstillingene for et st\u00f8ttet CSI-kamera fra nettgrensesnittet og Android.\n- Android kan oppdatere, starte p\u00e5 nytt og sl\u00e5 av den parede hovedserveren og valgte skrivernoder. Avslutning av en node har egen tillatelse.\n- Last ned og installer oppdateringen med \u00e9n handling. Enheten venter p\u00e5 ledige skrivere, og administratoren velger aktivering etterp\u00e5.\n- Utgivelsen inneholder en signert Android-APK og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.30\n\n- Frakoblede Marlin USB-skrivere har **Koble til** under **Tilkobling** i Centauri3D Control og i Android. Noden pr\u00f8ver sist fungerende baudrate f\u00f8r automatisk s\u00f8k.\n- N\u00e5r en foreldet OctoPrint-n\u00f8kkel blir avvist, kontrollerer noden om den lokale skriveren allerede har en fungerende n\u00f8kkel. Hovedserveren beholder paringen og noden beholder OctoPrint-n\u00f8kkelen lokalt.\n- Visningsnavn kan endres p\u00e5 skrivere og noder. Android har valget i menyen p\u00e5 skriverkortet. Nettgrensesnittet har det under **Skrivere** og p\u00e5 hvert nodekort under **Oppdateringer**.\n- Tannhjulet ved kameraet \u00e5pner innstillingene i appen eller hovedserverens nettgrensesnitt. For et paret CSI-kamera lagrer hovedserveren innstillingene p\u00e5 noden. Begge serverne m\u00e5 kj\u00f8re 0.3.30 eller nyere.\n- Endre vedlikeholds-, installasjons- og avslutningstilgang fra hovedserveren eller Android. Endring krever administratorbekreftelse fra begge serverne.\n- **SSH-terminal** p\u00e5 nodekortet \u00e5pner valgt node i en SSH-klient. Noden m\u00e5 ha SSH aktivert og kunne n\u00e5s fra enheten.\n\nSignert Android-APK og Debian-pakker for amd64 og arm64."
 }
