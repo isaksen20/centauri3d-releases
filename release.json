@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.27",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.27",
+  "release_tag": "v0.3.29",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.29",
   "components": {
     "android": {
-      "version": "0.3.27",
-      "file": "Centauri3D-0.3.27.apk",
-      "size": 23651540,
-      "sha256": "fa19f238bac5cf7ec246ab6e80179df64369c8e3991e50b429d876ead7f47560",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.27/Centauri3D-0.3.27.apk"
+      "version": "0.3.29",
+      "file": "Centauri3D-0.3.29.apk",
+      "size": 23692500,
+      "sha256": "8173344fdeb068f2e79aec1ed4da5b6ae5bc1e7fb81463dac88e5451b18fc1e0",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/Centauri3D-0.3.29.apk"
     },
     "server_amd64": {
-      "version": "0.3.27-1",
-      "file": "centauri3d_0.3.27-1_amd64.deb",
-      "size": 3754060,
-      "sha256": "09221bb0ce97ada59de16655f1013e6b4a0eede9b712ce09bf9f8e72ceb94e03",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.27/centauri3d_0.3.27-1_amd64.deb"
+      "version": "0.3.29-1",
+      "file": "centauri3d_0.3.29-1_amd64.deb",
+      "size": 3770292,
+      "sha256": "f00e9b0152208f96f59dce6bfd76e2f61ae0fcb31656956327cc51f7cc0a698e",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/centauri3d_0.3.29-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.27-1",
-      "file": "centauri3d_0.3.27-1_arm64.deb",
-      "size": 3241592,
-      "sha256": "bacd2318a027b946eabfc8472ba3bd695049699c7dda360e85f7bc5c38d5a038",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.27/centauri3d_0.3.27-1_arm64.deb"
+      "version": "0.3.29-1",
+      "file": "centauri3d_0.3.29-1_arm64.deb",
+      "size": 3257140,
+      "sha256": "55f9496f45a19451c6f88ea654af729d1ff1e2dc4d77c079894080b7aca9d9c9",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.29/centauri3d_0.3.29-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.27\n\n- Serveren kontrollerer og beholder den forrige signerte Debian-pakken f\u00f8r en oppdatering installeres. Hvis den nye versjonen ikke starter, g\u00e5r Centauri3D tilbake til forrige pakke.\n- En paret Android-app kan klargj\u00f8re, installere og aktivere en serveroppdatering etter bekreftelse med serverens administratorpassord.\n- Oppdateringssidene viser operativsystem, arkitektur, pakkest\u00f8rrelse og signerte utgivelsesnotater."
+  "notes": "## Centauri3D 0.3.29\n\n- \u00c5pne den innebygde Linux-terminalen under Innstillinger \u2192 Terminal i Centauri3D Control. Debian-verter kan aktivere den med den medf\u00f8lgende kommandoen p\u00e5 Linux-verten.\n- Tannhjul ved Fullskjerm \u00e5pner kamerainnstillingene for et st\u00f8ttet CSI-kamera fra nettgrensesnittet og Android.\n- Android kan oppdatere, starte p\u00e5 nytt og sl\u00e5 av den parede hovedserveren og valgte skrivernoder. Avslutning av en node har egen tillatelse.\n- Last ned og installer oppdateringen med \u00e9n handling. Enheten venter p\u00e5 ledige skrivere, og administratoren velger aktivering etterp\u00e5.\n- Utgivelsen inneholder en signert Android-APK og Debian-pakker for amd64 og arm64."
 }
