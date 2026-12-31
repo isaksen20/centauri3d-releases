@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.34",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.34",
+  "release_tag": "v0.3.36",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.36",
   "components": {
     "android": {
-      "version": "0.3.34",
-      "file": "Centauri3D-0.3.34.apk",
-      "size": 23848148,
-      "sha256": "56c89ceaf08585926f821b4cca688701441aade2dd9f4c72e22a521c2d1bdd8c",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.34/Centauri3D-0.3.34.apk"
+      "version": "0.3.36",
+      "file": "Centauri3D-0.3.36.apk",
+      "size": 23864532,
+      "sha256": "54ba63e710dfb91891f4a7b3cbe477352243c46ee56b274fa321e2fc8fe89a5c",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/Centauri3D-0.3.36.apk"
     },
     "server_amd64": {
-      "version": "0.3.34-1",
-      "file": "centauri3d_0.3.34-1_amd64.deb",
-      "size": 3844860,
-      "sha256": "520811803ecde375e854d7b39b1e8a45c2f7d2ff71450096fbc02207a0a1dbd0",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.34/centauri3d_0.3.34-1_amd64.deb"
+      "version": "0.3.36-1",
+      "file": "centauri3d_0.3.36-1_amd64.deb",
+      "size": 3848944,
+      "sha256": "06ba63887cfe5e90494942487edfd78c27d83c0e9f08f290dedaa362c81bcc8c",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/centauri3d_0.3.36-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.34-1",
-      "file": "centauri3d_0.3.34-1_arm64.deb",
-      "size": 3323672,
-      "sha256": "d356d88f65cf2f487d4098d8096f94e681d3609d27d13b65e99f3000ab3fe7f9",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.34/centauri3d_0.3.34-1_arm64.deb"
+      "version": "0.3.36-1",
+      "file": "centauri3d_0.3.36-1_arm64.deb",
+      "size": 3325752,
+      "sha256": "501f10769f7e8fe30ad99df3562e37b74f9f1d8e698730ba0fe9800f6ce0603b",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.36/centauri3d_0.3.36-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.34\n\n- **Kameraer** ligger under skriverlisten i Android for den parede serveren. Den viser forh\u00e5ndsvisninger fra skriverkameraer og romkameraer samtidig. Trykk p\u00e5 et bilde for st\u00f8rre visning. Automatisk forh\u00e5ndsvisning henter kun bilder som er synlige p\u00e5 skjermen.\n- **Paret server** viser romkameraene separat. Legg til et ESP32-CAM eller et annet lokalt JPEG- eller MJPEG-kamera under **Innstillinger \u2192 Romkameraer** i Centauri3D Control. Centauri3D videresender bildene over den eksisterende paringen.\n- Oppdateringen inkluderer **Plugins** per OctoPrint USB-node i web og Android, USB-knappen **Koble fra**, og Home Assistant-str\u00f8mstyring via to lokale webhooks. Se [utgivelsesnotatene for 0.3.33](https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.33) for detaljene.\n- Nye **Raspberry Pi 3/4-testbilder** inkluderer Centauri3D 0.3.34 og OctoPrint USB. **OS** passer for nettleser og Android. **Control** inkluderer ogs\u00e5 touchgrensesnittet. Wi-Fi-malen er p\u00e5 oppstartspartisjonen. Bildene er kontrollert for partisjoner, filsystem, sjekksummer og innebygde pakker. Fysisk oppstart av disse bildefilene gjenst\u00e5r.\n\nInstaller 0.3.34 p\u00e5 hovedserveren og bruk den nye APK-en for kameraoversikten. Har du allerede en fungerende Pi-installasjon, bruk ARM64 Debian-pakken for \u00e5 beholde oppsettet."
+  "notes": "## Nytt i 0.3.36\n\n- Styringsringen i Android og nettgrensesnittet samler aksebevegelse, hjemkj\u00f8ring, kamerabilde og zoom. Velg mellom 0,5, 1, 10 og 100 mm.\n- Android har valg mellom \u00e9n og to kolonner under **Innstillinger \u2192 Flisoppsett**. To kolonner er standard. Kameraoversikten viser hele kamerabildet i kildens proporsjoner.\n- USB-noden viser en feilmelding hvis den valgte eller sist brukte USB-porten mangler. En ny port kan velges i OctoPrint.\n\nUtgivelsen inneholder en signert Android-APK og serverpakker for Debian amd64 og arm64. Styringen er testet mot en simulert skriver i Firefox og Android-emulator."
 }
