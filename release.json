@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.31",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.31",
+  "release_tag": "v0.3.32",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.32",
   "components": {
     "android": {
-      "version": "0.3.31",
-      "file": "Centauri3D-0.3.31.apk",
+      "version": "0.3.32",
+      "file": "Centauri3D-0.3.32.apk",
       "size": 23774420,
-      "sha256": "11ab30437e627252fd33bc98477af9262ab483cb21fe2276109334bdcc98afcb",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/Centauri3D-0.3.31.apk"
+      "sha256": "14beb0a4cc40fd11fd6356e68bc57c578384ce3c11b963890fc64b16c1fa9c3b",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/Centauri3D-0.3.32.apk"
     },
     "server_amd64": {
-      "version": "0.3.31-1",
-      "file": "centauri3d_0.3.31-1_amd64.deb",
-      "size": 3817252,
-      "sha256": "f5704ca7e8a12b5e169ba0e05c120fd3575df376e703fc2195a3c8e2230edd81",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/centauri3d_0.3.31-1_amd64.deb"
+      "version": "0.3.32-1",
+      "file": "centauri3d_0.3.32-1_amd64.deb",
+      "size": 3819852,
+      "sha256": "d8d43a4e8d20bbf0b17aeb037a34838a1e1a3abbcd4e932feda8115fdc6b9e9e",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/centauri3d_0.3.32-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.31-1",
-      "file": "centauri3d_0.3.31-1_arm64.deb",
-      "size": 3296076,
-      "sha256": "3f74764fea185775feeaf0b5ca0157ef24c05513023cc18619f074ab9518e71e",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.31/centauri3d_0.3.31-1_arm64.deb"
+      "version": "0.3.32-1",
+      "file": "centauri3d_0.3.32-1_arm64.deb",
+      "size": 3296544,
+      "sha256": "40e74015e7e3ccd9ea1eb8690f624042a7b4282149c3b91610675783660411db",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.32/centauri3d_0.3.32-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.31\n\n- Bjellen i Centauri3D Control og **Oppdateringer** i nettgrensesnittet og Android viser tilgjengelige oppdateringer for installerte tillegg p\u00e5 hovedserveren og godkjente skrivernoder.\n- Velg **Oppdater** og bekreft med administratorpassordet. Oppdateringen kj\u00f8res p\u00e5 maskinen som har tillegget, og venter p\u00e5 ledige skrivere og ferdig slicing. Varselet forsvinner etter at den nye versjonen er registrert.\n- Bubblewrap og \u00b5Streamer bruker Debians pakkekilder. OctoPrint bruker Debian-pakken for Centauri3D USB n\u00e5r en nyere pakke er tilgjengelig fra APT eller den signerte Centauri3D-kanalen. OrcaSlicer kan oppdateres fra en Debian-pakke eller til den godkjente AppImage-utgaven for amd64 og arm64.\n- For sentrale tillegg p\u00e5 en node m\u00e5 begge serverne kj\u00f8re 0.3.31 eller nyere. Hovedserveren trenger installasjonstilgang p\u00e5 noden.\n- Oppdateringssjekken for Centauri3D henter den signerte versjonslisten i samme overf\u00f8ringsformat p\u00e5 alle plattformer.\n\nSignert Android-APK og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.32\n\n- Bruk samme innlogging eller appparing til \u00e5 klargj\u00f8re, installere og aktivere oppdateringer for server, noder og tillegg. Ordin\u00e6re innstillinger, inkludert kamera, kan lagres fra den aktive \u00f8kten.\n- Endring av nodetilganger bekreftes med nodens administratorpassord. Separat omstart eller avslutning av hele Linux-verten beholder passordbekreftelsen. Passordbytte og Linux-terminal bruker sine egne innloggingssteg.\n- Skriverveiviseren kan \u00e5pnes fra **Skrivere** etter f\u00f8rstegangsoppsettet. Den har en tilkoblingstest i nettgrensesnittet og Android som viser driver og status f\u00f8r du lagrer. Marlin-noder bruker godkjenningen p\u00e5 noden.\n\nOppdater hovedserveren f\u00f8r Android-appen hvis begge er eldre enn 0.3.32. Utgivelsen inneholder en signert APK og Debian-pakker for amd64 og arm64."
 }
