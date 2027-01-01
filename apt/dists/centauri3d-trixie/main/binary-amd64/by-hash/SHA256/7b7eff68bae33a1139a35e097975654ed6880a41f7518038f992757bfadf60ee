@@ -1,0 +1,21 @@
+Package: centauri3d
+Architecture: amd64
+Version: 0.3.46-1
+Priority: optional
+Section: net
+Maintainer: Centauri3D <build@centauri3d.invalid>
+Installed-Size: 11928
+Depends: adduser, init-system-helpers (>= 1.54), avahi-utils
+Recommends: xdg-utils
+Suggests: pkexec, kdialog | zenity, bubblewrap, ustreamer
+Filename: pool/main/c/centauri3d/amd64/centauri3d_0.3.46-1_amd64.deb
+Size: 3895844
+MD5sum: 3143cd3a434eaaa65635c9c1aa05f7d8
+SHA1: e00288b2713c8107e431856ddcb6509430609202
+SHA256: e0cd53f0fd081ba463bc941ce5291c991ab9850e446e18f575db57f092e826b0
+SHA512: cb4737ca1073398a66fad76eac995f22f7b36fa261e8c3f14a77a07fb84ffada897f6fd68a6babc186fc04ad8a16c8fd3c813cd4ba6670174314ff366b380fcd
+Description: local network gateway for 3D printers
+ Runs the Centauri3D API for Elegoo Centauri Carbon, Moonraker and
+ OctoPrint printers. Includes TLS pairing, LAN server discovery and a
+ browser-based administration panel.
+
