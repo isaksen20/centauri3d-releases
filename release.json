@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "repository": "isaksen20/centauri3d-releases",
-  "release_tag": "v0.3.45",
-  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.45",
+  "release_tag": "v0.3.46",
+  "release_url": "https://github.com/isaksen20/centauri3d-releases/releases/tag/v0.3.46",
   "components": {
     "android": {
-      "version": "0.3.45",
-      "file": "Centauri3D-0.3.45.apk",
+      "version": "0.3.46",
+      "file": "Centauri3D-0.3.46.apk",
       "size": 24040660,
-      "sha256": "f2e5fa199066cb63b8fe982d8be797b488c61e0faf45b2b55e0c950c9c61e137",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.45/Centauri3D-0.3.45.apk"
+      "sha256": "13ba838a69387700b24d57c7f66c3de61ff6a28822e37f301c5e15ae4d50c930",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.46/Centauri3D-0.3.46.apk"
     },
     "server_amd64": {
-      "version": "0.3.45-1",
-      "file": "centauri3d_0.3.45-1_amd64.deb",
-      "size": 3896032,
-      "sha256": "a5349d797f2ed5f7f1251878c0e519c8c80de45a3b5b62ad54a0b6af5bc910b9",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.45/centauri3d_0.3.45-1_amd64.deb"
+      "version": "0.3.46-1",
+      "file": "centauri3d_0.3.46-1_amd64.deb",
+      "size": 3895844,
+      "sha256": "e0cd53f0fd081ba463bc941ce5291c991ab9850e446e18f575db57f092e826b0",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.46/centauri3d_0.3.46-1_amd64.deb"
     },
     "server_arm64": {
-      "version": "0.3.45-1",
-      "file": "centauri3d_0.3.45-1_arm64.deb",
-      "size": 3365400,
-      "sha256": "2f7baa62cf551abeb8fff168b299b7f8acb241db6d52f065f3189947b6be6e46",
-      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.45/centauri3d_0.3.45-1_arm64.deb"
+      "version": "0.3.46-1",
+      "file": "centauri3d_0.3.46-1_arm64.deb",
+      "size": 3366380,
+      "sha256": "532578fd74782f3f9b6f72806909879de502549645297517aaadfae01d026e2d",
+      "url": "https://github.com/isaksen20/centauri3d-releases/releases/download/v0.3.46/centauri3d_0.3.46-1_arm64.deb"
     }
   },
-  "notes": "## Centauri3D 0.3.45\n\n- Oppdater Centauri3D-serveren fra den signerte APT-kanalen under **Oppdateringer** i nettgrensesnittet og Android. Serveren kontrollerer at skriverne er ledige f\u00f8r oppgradering og starter tjenesten p\u00e5 nytt etter installasjonen.\n- Skriverveiviseren kan lagre en valgfri profil med referansegrenser for akser og temperatur.\n- RepRapFirmware 3.5+ kan legges til over nettverk for \u00e5 vise status, fremdrift, temperaturer og filer. Integrasjonen er skrivebeskyttet og testet mot en simulator. Fysisk Duet-testing gjenst\u00e5r.\n\nAPT-knappen krever den signerte APT-kilden p\u00e5 serveren og en aktiv Centauri3D-oppdateringsagent. Se [installasjonsveiledningen for Debian 13](https://isaksen20.github.io/centauri3d-releases/).\n\nUtgivelsen inneholder APK for Android og Debian-pakker for amd64 og arm64."
+  "notes": "## Centauri3D 0.3.46\n\n- Kameraoversikten og styringskameraet i Android og nettgrensesnittet viser direktestr\u00f8m uten den tidligere grensen p\u00e5 rundt fem bilder per sekund.\n- Kameraflisene p\u00e5 Androids kameraside viser direktestr\u00f8m mens de er synlige. Kameraer som bare leverer stillbilder, viser fortsatt stillbilder.\n- Oppdater fra 0.3.45 med **Oppdater server via APT** n\u00e5r skriverne er ledige. Knappen krever den signerte APT-kilden og en aktiv oppdateringsagent p\u00e5 serveren.\n\nUtgivelsen inneholder en signert Android-APK og Debian-pakker for amd64 og arm64."
 }
