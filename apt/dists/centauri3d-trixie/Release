@@ -1,30 +1,30 @@
-Valid-Until: Thu, 01 Apr 2027 11:57:14 +0000
+Valid-Until: Thu, 01 Apr 2027 14:11:00 +0000
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: centauri3d-trixie
 Components: main
-Date: Fri, 01 Jan 2027 11:57:14 +0000
+Date: Fri, 01 Jan 2027 14:11:00 +0000
 Label: Centauri3D
 NotAutomatic: yes
 Origin: Centauri3D
 Suite: centauri3d-trixie
 MD5Sum:
- f205440a8f60f5137d129d7eaa8e01b0              910 main/binary-amd64/Packages
- f259b8a6f0a180b48399595e62165aee              632 main/binary-amd64/Packages.gz
- 51b53a6e8e3d622a80b63af6522007d0              910 main/binary-arm64/Packages
- 438260eecc82d0608df2459dce9f8d28              631 main/binary-arm64/Packages.gz
+ acd8b64efb79e01d3c0ae40a870ddf1f              910 main/binary-amd64/Packages
+ 387319deab49d5a2f566202b98752169              630 main/binary-amd64/Packages.gz
+ ceda4bff06cd2e634ade3ae0f92b1ae1              910 main/binary-arm64/Packages
+ 5372d98839a04b1880b30251970141f3              629 main/binary-arm64/Packages.gz
 SHA1:
- 27ad1a3bf7075fbc94eacc09cb9462cf14a41c29              910 main/binary-amd64/Packages
- a5f290904ac44b3c42388b983812ff110def7e67              632 main/binary-amd64/Packages.gz
- 9e71a4f2fd7f1884975367226f9b4cc6f7e33da7              910 main/binary-arm64/Packages
- ac865d25c583b15c8dacda82bc9c2115b272dc59              631 main/binary-arm64/Packages.gz
+ fb8d001e2f988816ed1b696b718e71334283a525              910 main/binary-amd64/Packages
+ c1886f6116c573c8ea048e10c5d053c1be407b7d              630 main/binary-amd64/Packages.gz
+ 477ae5a20511141ac7c67692b78ce6f124e4cb51              910 main/binary-arm64/Packages
+ 25c05891a4de55237aa8b39e7093b33519b99588              629 main/binary-arm64/Packages.gz
 SHA256:
- 42d60de9be7e723bb402e834d92fe32f414ae3430b47b2dfba26839437542e41              910 main/binary-amd64/Packages
- c6a0c3a0a5f9c33b4491ac6c96dd1d1177c4c65976d31f4ac4e63947969767c2              632 main/binary-amd64/Packages.gz
- f8d6477ff77da45852b8af2196cc687549a960c24eca40b2e7d383bf6f9f142f              910 main/binary-arm64/Packages
- e877f208a5fd91f5cb8fff12b2acb190db69c147ebc0ea64334fb2e9ed036435              631 main/binary-arm64/Packages.gz
+ ed2b2f64063185a6c4401f0d992511f1cfc33e1c2962386165d4d8be01dfc97f              910 main/binary-amd64/Packages
+ 16256afcd150d3ac1e5a5fc12ef90fe0c441379bc44cc3aaeebb1de87dfcd767              630 main/binary-amd64/Packages.gz
+ c77264beea4c11b5b3c8a5cde73a83137b90187a7d32c26cd41406f75dd134d4              910 main/binary-arm64/Packages
+ e004ee3a53439b1d11ecb8a7d1b2321eb1bb59afc2fa4d31fc097bbc05ddfc01              629 main/binary-arm64/Packages.gz
 SHA512:
- 4f36302317fb81899f1f6f505c7589aba506f02402c06ecdfbfced4ade1473009fbf04447846576fa8324eb97043d1544e2244535bae7c93585b07ab0c5d9162              910 main/binary-amd64/Packages
- 1fd9ff86dd48ab2a70eae88b7bc459aa17d1b0262ee750b76bdfe76deb5b9e8fc42b3a1b209767b0f6cf27a64297bc1f91732ae5acfcd4fb48381a0be4f6e3a6              632 main/binary-amd64/Packages.gz
- eaa972bf8fe60fd30129aa9e249906932a45d1089570e4eac7fb911e083d72d92b86aa7a48dc1cd6f5cd46c2e073a86fcb495519dc971602921ab790fac535b3              910 main/binary-arm64/Packages
- 2094ecd8b47d202a04fc0df50e823e8357c16dc16ff75112d9581a475d7c66ff1700bae594cbf0b4c0fd1d9df0da9caab3c111505f3c8fa5ece6b883266c91f8              631 main/binary-arm64/Packages.gz
+ dd30553e0ada8e48661f987b0462c9164576f7f83a25501e547f5a0d1648137141913dc3ec0db16cc410c301124ab8dd240f3b597b2c437518df9eb54c681617              910 main/binary-amd64/Packages
+ 9322393b63fdd499cee5f3591c31abe2b23c9da9a4fd98ff45c40a54860162879f47a06192e59d7dabeebe3626a140c52b94f6cc902e2e9b8024876f8ff2f8cb              630 main/binary-amd64/Packages.gz
+ e90e42be1fd38b81458f41007cd9583ea98f017d70d353968eff13762a2b94e262b00ff3dc317129db1a27545f41f42207c224bbc2582c8be9a34c27351c4c04              910 main/binary-arm64/Packages
+ d8ef084adc402642f62660129a4ab365ac881c5556920e3a10587f4e6996a90b740590d1a8708a52976742a3eec49a0c78893c14bf15cb823d7e352decf2c745              629 main/binary-arm64/Packages.gz
