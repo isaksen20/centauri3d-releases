@@ -1,12 +1,12 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
-Valid-Until: Thu, 01 Apr 2027 11:55:12 +0000
+Valid-Until: Thu, 01 Apr 2027 11:57:14 +0000
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: centauri3d-trixie
 Components: main
-Date: Fri, 01 Jan 2027 11:55:12 +0000
+Date: Fri, 01 Jan 2027 11:57:14 +0000
 Label: Centauri3D
 NotAutomatic: yes
 Origin: Centauri3D
@@ -33,8 +33,8 @@ SHA512:
  2094ecd8b47d202a04fc0df50e823e8357c16dc16ff75112d9581a475d7c66ff1700bae594cbf0b4c0fd1d9df0da9caab3c111505f3c8fa5ece6b883266c91f8              631 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRpnL2lG3dY2X732tZT3K0FdmYJDwUCazeUIAAKCRBT3K0FdmYJ
-D3RiAP9jPo3djmJsdbA10TLj3Edhm2f7CHrVuJ/sQv2tkZ1v4wEA91aVvNHhLGrH
-AxV+u9F2pvJrEK4+Cq066tN8XyaLGA0=
-=2IqQ
+iHUEARYIAB0WIQRpnL2lG3dY2X732tZT3K0FdmYJDwUCazeUmgAKCRBT3K0FdmYJ
+D6KrAQCSIxWTjTsMUDpJppn4pcYDy3LuuAwmypgDe+VSgRDwOQEAvWB1vOgDtGH/
+7ME/L8gRQIqg9iMEX6Tmx66WFvUp0wE=
+=n9+r
 -----END PGP SIGNATURE-----

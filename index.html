@@ -3,9 +3,15 @@
 <meta charset="utf-8">
 <title>Centauri3D APT</title>
 <h1>Centauri3D APT for Debian 13</h1>
-<ul>
-<li><a href="apt/centauri3d.sources">APT-kilde for Centauri3D</a></li>
-<li><a href="apt/centauri3d-archive-keyring.gpg">Offentlig arkivnøkkel</a></li>
-<li><a href="https://github.com/isaksen20/centauri3d#signert-apt-kanal-for-debian-13">Installasjonsveiledning</a></li>
-</ul>
+<p>Centauri3D 0.3.44-1 for amd64 og arm64.</p>
+<p>Last ned <a href="apt/centauri3d-archive-keyring.gpg">arkivnøkkelen</a> og
+<a href="apt/centauri3d.sources">APT-kilden</a> til samme mappe. Kontroller nøkkelen før installasjon.</p>
+<pre>gpg --show-keys --fingerprint centauri3d-archive-keyring.gpg</pre>
+<p>Arkivnøkkelens fingeravtrykk er <code>699CBDA51B7758D97EF7DAD653DCAD057666090F</code>.</p>
+<pre>sudo install -d -m 0755 /etc/apt/keyrings
+sudo install -m 0644 centauri3d-archive-keyring.gpg /etc/apt/keyrings/
+sudo install -m 0644 centauri3d.sources /etc/apt/sources.list.d/
+sudo apt update
+sudo apt install -t centauri3d-trixie centauri3d</pre>
+<p>Installer når skriverne er ledige. En manuell APT-oppgradering kan starte Centauri3D-tjenesten på nytt.</p>
 </html>

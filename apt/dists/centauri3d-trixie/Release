@@ -1,9 +1,9 @@
-Valid-Until: Thu, 01 Apr 2027 11:55:12 +0000
+Valid-Until: Thu, 01 Apr 2027 11:57:14 +0000
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: centauri3d-trixie
 Components: main
-Date: Fri, 01 Jan 2027 11:55:12 +0000
+Date: Fri, 01 Jan 2027 11:57:14 +0000
 Label: Centauri3D
 NotAutomatic: yes
 Origin: Centauri3D
