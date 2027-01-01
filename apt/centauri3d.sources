@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://isaksen20.github.io/centauri3d-releases/apt/
+Suites: centauri3d-trixie
+Components: main
+Signed-By: /etc/apt/keyrings/centauri3d-archive-keyring.gpg
